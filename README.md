@@ -16,6 +16,8 @@
 
 ## 👋 About me
 
+Hi, I’m **Borhen Ghrairi**, a full-stack software engineer from Tunisia (SESAME University, 2024). I turn business needs into reliable Java / Spring Boot / Angular applications, and today into AI features that people actually use: assistants that read technical manuals, cite their sources and help technicians fix things faster.
+
 - 💻 Full-stack software engineer with 2+ years of Java / Spring Boot / Angular for clients in France, Kenya and Tunisia.
 - 🤖 Java consultant and AI integrator: I build an AI platform for industrial maintenance — LLM-based diagnosis assistant with cited sources, RAG, MCP agents and a Neo4j knowledge graph.
 - 🛠️ Built from scratch an intervention planner integrated with IBM Maximo, deployed for two clients.
@@ -76,6 +78,9 @@
       <h3><a href="https://github.com/BorhenGh/StagePFA">🏥 Medicon</a></h3>
       <sub><i>Internship project · clinic management</i></sub>
       <p>Web platform that simplifies the day-to-day management of medical clinics: patients, appointments, consultations.</p>
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+      <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js" />
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/BorhenGh/GestionHotel">🏨 Hotel management</a></h3>
@@ -106,7 +111,7 @@
 <summary><b>🇫🇷 Version française</b></summary>
 <br/>
 
-Je suis **Borhen Ghrairi**, ingénieur logiciel full stack Java / Spring Boot / Angular, Python et IA, en Tunisie.
+Je m’appelle **Borhen Ghrairi**, ingénieur logiciel full stack en Tunisie (Université SESAME, 2024). Je transforme les besoins métier en applications Java / Spring Boot / Angular fiables, et aujourd’hui en fonctionnalités d’IA vraiment utilisées : des assistants qui lisent les manuels techniques, citent leurs sources et aident les techniciens à réparer plus vite.
 
 - 💻 Plus de 2 ans de développement Java / Spring Boot / Angular pour des clients en France, au Kenya et en Tunisie.
 - 🤖 Consultant Java et intégrateur IA : je construis une plateforme d’IA pour la maintenance industrielle — assistant de diagnostic par LLM avec sources citées, RAG, agents MCP et graphe de connaissances Neo4j.
