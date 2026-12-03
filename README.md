@@ -1,7 +1,9 @@
-<!-- Bannière animée -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=200&section=header&text=Borhen%20Ghrairi&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Engineer%20%C2%B7%20Java%20%2F%20Spring%20Boot%20%C2%B7%20Angular%20%C2%B7%20Python%20%26%20AI&descSize=16&descAlignY=58&animation=fadeIn" alt="Borhen Ghrairi" />
-</p>
+<!-- En-tête : icônes animées (Fluent Emoji animés) au lieu d'une bannière avec le nom -->
+<h2 align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="36" alt="Waving hand" />
+  Welcome to my GitHub
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" width="36" alt="Technologist" />
+</h2>
 
 <!-- Texte qui s'écrit tout seul -->
 <p align="center">
@@ -14,7 +16,7 @@
   <img src="https://komarev.com/ghpvc/?username=BorhenGh&style=for-the-badge&color=4F46E5&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
-## 👋 About me
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="30" alt="Robot" /> About me
 
 Hi, I’m **Borhen Ghrairi**, a full-stack software engineer from Tunisia (SESAME University, 2024). I turn business needs into reliable Java / Spring Boot / Angular applications, and today into AI features that people actually use: assistants that read technical manuals, cite their sources and help technicians fix things faster.
 
@@ -49,7 +51,7 @@ Hi, I’m **Borhen Ghrairi**, a full-stack software engineer from Tunisia (SESAM
 </p>
 <p align="center"><b>Cloud & tools</b><br/><img src="https://skillicons.dev/icons?i=docker,aws,azure,git,maven,postman&theme=dark" alt="Cloud and tools" /></p>
 
-## 🚀 Featured projects
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="30" alt="Rocket" /> Featured projects
 
 <table>
   <tr>
