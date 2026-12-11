@@ -131,6 +131,16 @@ Hi, I’m **Borhen Ghrairi**, a full-stack software engineer from Tunisia (SESAM
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3>🎓 Training management</h3>
+      <sub><i>Team project of 3 · school project, 2023</i></sub>
+      <p>Training catalogue, requests validated by the manager, employee skills and training plans. My part: the Spring Boot API (requests, skills, plans, PDF) and part of the front.</p>
+      <img src="https://img.shields.io/badge/Angular_15-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
+      <img src="https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+      <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <p><a href="https://portoflioborhen.vercel.app/demos/gestion-formation/"><b>▶ Live demo</b></a> · <a href="https://github.com/BorhenGh/gestion-formation">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
       <h3>🚗 Karhba Doc AI</h3>
       <sub><i>In progress · private repository for now</i></sub>
       <p>A project run like in a company: sprints, backlog, architecture decision records and CI from day one. Car fault diagnosis for Tunisian drivers: describe a problem in Darija, French or English, get the likely causes, the parts with a quote, and the nearest suitable garage. First service delivered, the AI part comes next.</p>
@@ -141,6 +151,8 @@ Hi, I’m **Borhen Ghrairi**, a full-stack software engineer from Tunisia (SESAM
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
       <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🌐 All demos in one place</h3>
       <sub><i>Portfolio · fictional data · no sign-up</i></sub>
@@ -175,7 +187,7 @@ Je m’appelle **Borhen Ghrairi**, ingénieur logiciel full stack en Tunisie (Un
 - 🔭 Je construis **Karhba Doc AI** : une plateforme qui diagnostique une panne de voiture décrite en darija, en français ou en anglais, puis trouve le bon garage et les bonnes pièces.
 - 🌐 Chaque projet a une **démo en ligne** sur mon [portfolio](https://portoflioborhen.vercel.app) : elle tourne dans le navigateur, avec des données fictives, sans inscription.
 
-**Projets avec démo** : apprendre l’anglais en famille (Learn With Daddy), gestion de clinique, gestion d’hôtel, plateforme de freelances (projet d’équipe), Souk El Hayawan (annonces d’animaux), TounsiKids (boutique de jouets).
+**Projets avec démo** : apprendre l’anglais en famille (Learn With Daddy), gestion de clinique, gestion d’hôtel, plateforme de freelances (projet d’équipe), gestion de formation (projet d’équipe, 2023), Souk El Hayawan (annonces d’animaux), TounsiKids (boutique de jouets).
 
 - 📫 Contact : [LinkedIn](https://www.linkedin.com/in/borhen-ghrairi-48040b141/) · [e-mail](mailto:borhenghrairi7@gmail.com) · [portfolio](https://portoflioborhen.vercel.app)
 
