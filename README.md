@@ -154,6 +154,16 @@ Hi, I’m **Borhen Ghrairi**, a full-stack software engineer from Tunisia (SESAM
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3>🛣️ Carpooling platform</h3>
+      <sub><i>2017 project, repaired in 2026 with the same stack</i></sub>
+      <p>Three spaces: admin (accounts and trips to approve), driver (publish trips, answer booking requests) and traveller (search and book a seat). Classic Spring MVC with JSP views, kept on its 2017 technology.</p>
+      <img src="https://img.shields.io/badge/Spring_MVC_3-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring MVC" />
+      <img src="https://img.shields.io/badge/JSP-F89820?style=flat-square&logo=openjdk&logoColor=white" alt="JSP" />
+      <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <p><a href="https://portoflioborhen.vercel.app/demos/covoiturage/"><b>▶ Live demo</b></a> · <a href="https://github.com/BorhenGh/covoiturage-spring-mvc">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
       <h3>🌐 All demos in one place</h3>
       <sub><i>Portfolio · fictional data · no sign-up</i></sub>
       <p>Each demo runs entirely in the browser: demo accounts are shown on the login pages, and your changes stay on your device.</p>
@@ -187,7 +197,7 @@ Je m’appelle **Borhen Ghrairi**, ingénieur logiciel full stack en Tunisie (Un
 - 🔭 Je construis **Karhba Doc AI** : une plateforme qui diagnostique une panne de voiture décrite en darija, en français ou en anglais, puis trouve le bon garage et les bonnes pièces.
 - 🌐 Chaque projet a une **démo en ligne** sur mon [portfolio](https://portoflioborhen.vercel.app) : elle tourne dans le navigateur, avec des données fictives, sans inscription.
 
-**Projets avec démo** : apprendre l’anglais en famille (Learn With Daddy), gestion de clinique, gestion d’hôtel, plateforme de freelances (projet d’équipe), gestion de formation (projet d’équipe, 2023), Souk El Hayawan (annonces d’animaux), TounsiKids (boutique de jouets).
+**Projets avec démo** : apprendre l’anglais en famille (Learn With Daddy), gestion de clinique, gestion d’hôtel, plateforme de freelances (projet d’équipe), gestion de formation (projet d’équipe, 2023), covoiturage (2017), Souk El Hayawan (annonces d’animaux), TounsiKids (boutique de jouets).
 
 - 📫 Contact : [LinkedIn](https://www.linkedin.com/in/borhen-ghrairi-48040b141/) · [e-mail](mailto:borhenghrairi7@gmail.com) · [portfolio](https://portoflioborhen.vercel.app)
 
