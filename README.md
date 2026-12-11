@@ -172,10 +172,24 @@ Hi, I’m **Borhen Ghrairi**, a full-stack software engineer from Tunisia (SESAM
   </tr>
 </table>
 
-### Internship projects (no live demo)
+### Other projects (no live demo)
 
 - 🏟️ **Sports association website + back-office** (summer 2022) · ASP.NET Core 3.1 Web API, Angular 13, SQL Server · [Code](https://github.com/BorhenGh/GestionAssociationSportiveSTB)
 - 🩺 **Medicon, medical web app** (summer 2023) · patients, appointments and consultations · Spring Boot, Hibernate, PostgreSQL, Angular · company code, not published
+- 🌾 **Agazone** (2023, team of 2) · Laravel 10 / MySQL site connecting farmers with agricultural experts: sign-up with admin validation, expert search by specialty and region, appointments, on-site visits, Q&A · my part: accounts, roles, search, bookings, e-mails · private repo
+- ⚙️ **DevOps labs** (2023, school) · Jenkins pipelines that build Docker images for a Spring Boot / Angular app and a REST API and start them with Docker Compose, plus Cucumber + Selenium browser tests reported in Jenkins · [Code](https://github.com/BorhenGh/tp4jenkins)
+- 🎓 **E-learning platform** (2024 – 2025, team of 2, prototype) · sign-up and login by role, course catalogue, quizzes per chapter · my part: data model and Spring Boot 3 API, JWT auth, Angular course admin · private repo
+
+### Professional work (2025 – 2026, confidential)
+
+Described without client, product name or code. Details in interview.
+
+- 🗓️ **Maintenance work-order scheduler** (2025) · calendar, drag-and-drop technician assignment, team workload; launched from the client's CMMS (IBM Maximo 7.6 / MAS 8), which provides work orders and receives assignments · Spring Boot, Angular, REST
+- 🔗 **Ticket connector Azure DevOps → Jira** (2025) · webhooks in, Jira REST API out, real time, no duplicates; fields, comments, attachments, links and status · Java 17, Spring Boot 3, Docker on AWS
+- 🕸️ **CMMS data → knowledge graph pipeline** (2026) · capture, data-quality audit, LLM enrichment of free text after pseudonymisation, publishing to Neo4j; one configuration folder per client · my part: most of the Spring Boot orchestrator and the Angular screens · Java 21, Spring Boot 3, Angular, FastAPI, Neo4j
+- 🛠️ **AI diagnostic assistant for maintenance technicians** (2026) · tool-using LLM agent (MCP) over the knowledge graph and the manuals · my part: graph-facts tool, LLM cost tracking, manual-based tests, voice-dictated intervention reports · Python, Pydantic AI, MCP, OpenAI
+- 📦 **AI-assisted spare-parts stock audit** (2026) · business rules designed with the client (criticality, shortage risk, value, turnover), read-only CMMS pipeline, the AI proposes and the client validates in Excel, automated tests · Python, Claude, PostgreSQL, Playwright
+- 📄 **Business-rule check in client documents** (2026) · MCP server + Claude Code plugin: verdict with a controlled citation for every rule, missing rules proposed, Excel traceability report · written entirely by me · Python, MCP
 
 
 ## 📊 GitHub activity
@@ -203,7 +217,9 @@ Je m’appelle **Borhen Ghrairi**, ingénieur logiciel full stack en Tunisie (Un
 - 🔭 Je construis **Karhba Doc AI** : une plateforme qui diagnostique une panne de voiture décrite en darija, en français ou en anglais, puis trouve le bon garage et les bonnes pièces.
 - 🌐 Chaque projet a une **démo en ligne** sur mon [portfolio](https://portoflioborhen.vercel.app) : elle tourne dans le navigateur, avec des données fictives, sans inscription.
 
-**Projets avec démo** : apprendre l’anglais en famille (Learn With Daddy), gestion de clinique, gestion d’hôtel, plateforme de freelances (projet d’équipe), gestion de formation (projet d’équipe, 2023), covoiturage (2017), Souk El Hayawan (annonces d’animaux), TounsiKids (boutique de jouets). Sans démo en ligne : association sportive (stage, 2022) et Medicon (stage, 2023).
+**Projets avec démo** : apprendre l’anglais en famille (Learn With Daddy), gestion de clinique, gestion d’hôtel, plateforme de freelances (projet d’équipe), gestion de formation (projet d’équipe, 2023), covoiturage (2017), Souk El Hayawan (annonces d’animaux), TounsiKids (boutique de jouets). Sans démo en ligne : association sportive (stage, 2022), Medicon (stage, 2023), Agazone (projet à deux, 2023), labs DevOps (école, 2023) et une plateforme e-learning (prototype à deux, 2024 – 2025).
+
+**Projets professionnels (2025 – 2026, confidentiels, décrits sans client ni code)** : planificateur d'interventions de maintenance intégré à la GMAO, connecteur Azure DevOps → Jira, chaîne de données GMAO → graphe de connaissances, assistant IA de diagnostic, audit IA de stock de pièces de rechange, vérification de règles métier dans les documents d'un client.
 
 - 📫 Contact : [LinkedIn](https://www.linkedin.com/in/borhen-ghrairi-48040b141/) · [e-mail](mailto:borhenghrairi7@gmail.com) · [portfolio](https://portoflioborhen.vercel.app)
 
