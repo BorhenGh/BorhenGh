@@ -172,6 +172,12 @@ Hi, I’m **Borhen Ghrairi**, a full-stack software engineer from Tunisia (SESAM
   </tr>
 </table>
 
+### Internship projects (no live demo)
+
+- 🏟️ **Sports association website + back-office** (summer 2022) · ASP.NET Core 3.1 Web API, Angular 13, SQL Server · [Code](https://github.com/BorhenGh/GestionAssociationSportiveSTB)
+- 🩺 **Medicon, medical web app** (summer 2023) · patients, appointments and consultations · Spring Boot, Hibernate, PostgreSQL, Angular · company code, not published
+
+
 ## 📊 GitHub activity
 
 <p align="center">
@@ -197,7 +203,7 @@ Je m’appelle **Borhen Ghrairi**, ingénieur logiciel full stack en Tunisie (Un
 - 🔭 Je construis **Karhba Doc AI** : une plateforme qui diagnostique une panne de voiture décrite en darija, en français ou en anglais, puis trouve le bon garage et les bonnes pièces.
 - 🌐 Chaque projet a une **démo en ligne** sur mon [portfolio](https://portoflioborhen.vercel.app) : elle tourne dans le navigateur, avec des données fictives, sans inscription.
 
-**Projets avec démo** : apprendre l’anglais en famille (Learn With Daddy), gestion de clinique, gestion d’hôtel, plateforme de freelances (projet d’équipe), gestion de formation (projet d’équipe, 2023), covoiturage (2017), Souk El Hayawan (annonces d’animaux), TounsiKids (boutique de jouets).
+**Projets avec démo** : apprendre l’anglais en famille (Learn With Daddy), gestion de clinique, gestion d’hôtel, plateforme de freelances (projet d’équipe), gestion de formation (projet d’équipe, 2023), covoiturage (2017), Souk El Hayawan (annonces d’animaux), TounsiKids (boutique de jouets). Sans démo en ligne : association sportive (stage, 2022) et Medicon (stage, 2023).
 
 - 📫 Contact : [LinkedIn](https://www.linkedin.com/in/borhen-ghrairi-48040b141/) · [e-mail](mailto:borhenghrairi7@gmail.com) · [portfolio](https://portoflioborhen.vercel.app)
 
