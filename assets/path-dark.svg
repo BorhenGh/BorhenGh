@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="612" viewBox="0 0 680 612" role="img" aria-label="My path in 8 steps, from 2017 to 2026"><title>My path in 8 steps, from 2017 to 2026</title><desc>2017 First lines (The bachelor's degree); 2018–2020 Entrepreneurship (Agriculture and trade); 2021 The return (The engineering cycle); 2022 First field (Internship and academic project); 2023 The workshop (Internship and academic projects); 2024 Engineer (The degree and the first job); 2025 Integration (Consulting); 2026 AI (Applied AI); next: your team?</desc>
+<defs><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28,0H0V28" fill="none" stroke="#5aa8f6" stroke-opacity=".07" stroke-width="1"/></pattern><linearGradient id="sg" x1="0" x2="1"><stop offset="0" stop-color="#5aa8f6" stop-opacity=".22"/><stop offset="1" stop-color="#5aa8f6" stop-opacity="0"/></linearGradient></defs>
+<style>.lab{font:600 15px ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace;letter-spacing:.14em;fill:#a3b3c2}.yr{font:700 17px ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace;fill:#5aa8f6}.tt{font:600 21px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;letter-spacing:.12em;fill:#e2eaf3}.er{font:500 15px ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace;fill:#a3b3c2}.tg{font:700 14px ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace;letter-spacing:.1em;fill:#5aa8f6}.rw{animation:dip 14.0s linear infinite both}@keyframes dip{0%{opacity:.45}2.50%,100%{opacity:1}}.dot{fill:#5aa8f6;transform-box:fill-box;transform-origin:center;animation:pop 14.0s linear infinite both}@keyframes pop{0%{opacity:0;transform:scale(.4)}2.50%,100%{opacity:1;transform:scale(1)}}.halo{fill:none;stroke:#5aa8f6;stroke-width:2;transform-box:fill-box;transform-origin:center;opacity:0;animation:halo 14.0s ease-out infinite both}@keyframes halo{0%{opacity:0;transform:scale(.6)}.05%{opacity:.9;transform:scale(.6)}6.43%,100%{opacity:0;transform:scale(2.6)}}.axis{stroke-dasharray:448;stroke-dashoffset:0;animation:draw 14.0s linear 0.45s infinite both}@keyframes draw{0%{stroke-dashoffset:448}17.14%,100%{stroke-dashoffset:0}}.sel{transform:translateY(448px);animation:sel 14.0s steps(8,end) 0.45s infinite both}@keyframes sel{0%{transform:translateY(0)}17.14%,100%{transform:translateY(448px)}}.nx{transform-box:fill-box;transform-origin:center;animation:breathe 2.4s ease-in-out 3.6s 3}@keyframes breathe{50%{opacity:.35}}.fr{animation:fade .6s ease-out both}@keyframes fade{from{opacity:0}}@keyframes n0{0%,3.21%{opacity:1}3.22%,100%{opacity:0}}.n0{opacity:0;animation:n0 14.0s linear infinite both}@keyframes n1{0%,3.21%{opacity:0}3.22%,5.36%{opacity:1}5.37%,100%{opacity:0}}.n1{opacity:0;animation:n1 14.0s linear infinite both}@keyframes n2{0%,5.36%{opacity:0}5.37%,7.50%{opacity:1}7.51%,100%{opacity:0}}.n2{opacity:0;animation:n2 14.0s linear infinite both}@keyframes n3{0%,7.50%{opacity:0}7.51%,9.64%{opacity:1}9.65%,100%{opacity:0}}.n3{opacity:0;animation:n3 14.0s linear infinite both}@keyframes n4{0%,9.64%{opacity:0}9.65%,11.79%{opacity:1}11.80%,100%{opacity:0}}.n4{opacity:0;animation:n4 14.0s linear infinite both}@keyframes n5{0%,11.79%{opacity:0}11.80%,13.93%{opacity:1}13.94%,100%{opacity:0}}.n5{opacity:0;animation:n5 14.0s linear infinite both}@keyframes n6{0%,13.93%{opacity:0}13.94%,16.07%{opacity:1}16.08%,100%{opacity:0}}.n6{opacity:0;animation:n6 14.0s linear infinite both}@keyframes n7{0%,16.07%{opacity:0}16.08%,18.21%{opacity:1}18.22%,100%{opacity:0}}.n7{opacity:0;animation:n7 14.0s linear infinite both}@keyframes n8{0%,18.21%{opacity:0}18.22%,100%{opacity:1}}.n8{opacity:1;animation:n8 14.0s linear infinite both}@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<rect width="680" height="612" rx="12" fill="#0b1520"/><rect x="10" y="10" width="660" height="592" fill="url(#g)"/>
+<g class="fr"><rect x="10.5" y="10.5" width="659" height="591" rx="6" fill="none" stroke="#5aa8f6" stroke-opacity=".30"/><path d="M10,30V10H30 M650,10H670V30 M670,582V602H650 M30,602H10V582" fill="none" stroke="#5aa8f6" stroke-width="2.5" stroke-opacity="1"/></g>
+<text class="lab" x="30" y="46">MY PATH · 8 STEPS</text>
+<text class="lab" x="602" y="46" text-anchor="end" style="fill:#e2eaf3">SYNCHRONISED</text>
+<text class="lab n0" x="650" y="46" text-anchor="end" style="fill:#5aa8f6">0/8</text>
+<text class="lab n1" x="650" y="46" text-anchor="end" style="fill:#5aa8f6">1/8</text>
+<text class="lab n2" x="650" y="46" text-anchor="end" style="fill:#5aa8f6">2/8</text>
+<text class="lab n3" x="650" y="46" text-anchor="end" style="fill:#5aa8f6">3/8</text>
+<text class="lab n4" x="650" y="46" text-anchor="end" style="fill:#5aa8f6">4/8</text>
+<text class="lab n5" x="650" y="46" text-anchor="end" style="fill:#5aa8f6">5/8</text>
+<text class="lab n6" x="650" y="46" text-anchor="end" style="fill:#5aa8f6">6/8</text>
+<text class="lab n7" x="650" y="46" text-anchor="end" style="fill:#5aa8f6">7/8</text>
+<text class="lab n8" x="650" y="46" text-anchor="end" style="fill:#5aa8f6">8/8</text>
+<line x1="24" y1="64" x2="656" y2="64" stroke="#5aa8f6" stroke-opacity=".30"/>
+<g class="sel"><rect x="22" y="74" width="636" height="48" fill="url(#sg)"/><rect x="22" y="74" width="3" height="48" fill="#5aa8f6"/></g>
+<line x1="46" y1="98.0" x2="46" y2="546.0" stroke="#5aa8f6" stroke-opacity=".16" stroke-width="2"/>
+<line class="axis" x1="46" y1="98.0" x2="46" y2="546.0" stroke="#5aa8f6" stroke-width="2"/>
+<circle cx="46" cy="98.0" r="8" fill="#0b1520" stroke="#5aa8f6" stroke-opacity=".45" stroke-width="2"/>
+<circle class="dot" cx="46" cy="98.0" r="6" style="animation-delay:0.45s"/>
+<circle class="halo" cx="46" cy="98.0" r="8" style="animation-delay:0.45s"/>
+<g class="rw" style="animation-delay:0.45s"><text class="yr" x="72" y="94.0">2017</text><text class="tt" x="186" y="95.0">FIRST LINES</text><text class="er" x="186" y="116.0">The bachelor's degree</text><text class="er" x="72" y="116.0">01 / 08</text></g>
+<g class="dot" style="animation-delay:0.45s"><rect x="522" y="83.0" width="124" height="28" fill="#0b1520" stroke="#5aa8f6" stroke-width="1.5"/><path d="M533,92.0l9,5l-9,5z" fill="#5aa8f6"/><text class="tg" x="549" y="102.0">PLAYABLE</text></g>
+<circle cx="46" cy="154.0" r="8" fill="#0b1520" stroke="#5aa8f6" stroke-opacity=".45" stroke-width="2"/>
+<circle class="dot" cx="46" cy="154.0" r="6" style="animation-delay:0.75s"/>
+<circle class="halo" cx="46" cy="154.0" r="8" style="animation-delay:0.75s"/>
+<g class="rw" style="animation-delay:0.75s"><text class="yr" x="72" y="150.0">2018–2020</text><text class="tt" x="186" y="151.0">ENTREPRENEURSHIP</text><text class="er" x="186" y="172.0">Agriculture and trade</text><text class="er" x="72" y="172.0">02 / 08</text></g>
+<circle cx="46" cy="210.0" r="8" fill="#0b1520" stroke="#5aa8f6" stroke-opacity=".45" stroke-width="2"/>
+<circle class="dot" cx="46" cy="210.0" r="6" style="animation-delay:1.05s"/>
+<circle class="halo" cx="46" cy="210.0" r="8" style="animation-delay:1.05s"/>
+<g class="rw" style="animation-delay:1.05s"><text class="yr" x="72" y="206.0">2021</text><text class="tt" x="186" y="207.0">THE RETURN</text><text class="er" x="186" y="228.0">The engineering cycle</text><text class="er" x="72" y="228.0">03 / 08</text></g>
+<circle cx="46" cy="266.0" r="8" fill="#0b1520" stroke="#5aa8f6" stroke-opacity=".45" stroke-width="2"/>
+<circle class="dot" cx="46" cy="266.0" r="6" style="animation-delay:1.35s"/>
+<circle class="halo" cx="46" cy="266.0" r="8" style="animation-delay:1.35s"/>
+<g class="rw" style="animation-delay:1.35s"><text class="yr" x="72" y="262.0">2022</text><text class="tt" x="186" y="263.0">FIRST FIELD</text><text class="er" x="186" y="284.0">Internship and academic project</text><text class="er" x="72" y="284.0">04 / 08</text></g>
+<g class="dot" style="animation-delay:1.35s"><rect x="522" y="251.0" width="124" height="28" fill="#0b1520" stroke="#5aa8f6" stroke-width="1.5"/><path d="M533,260.0l9,5l-9,5z" fill="#5aa8f6"/><text class="tg" x="549" y="270.0">PLAYABLE</text></g>
+<circle cx="46" cy="322.0" r="8" fill="#0b1520" stroke="#5aa8f6" stroke-opacity=".45" stroke-width="2"/>
+<circle class="dot" cx="46" cy="322.0" r="6" style="animation-delay:1.65s"/>
+<circle class="halo" cx="46" cy="322.0" r="8" style="animation-delay:1.65s"/>
+<g class="rw" style="animation-delay:1.65s"><text class="yr" x="72" y="318.0">2023</text><text class="tt" x="186" y="319.0">THE WORKSHOP</text><text class="er" x="186" y="340.0">Internship and academic projects</text><text class="er" x="72" y="340.0">05 / 08</text></g>
+<g class="dot" style="animation-delay:1.65s"><rect x="522" y="307.0" width="124" height="28" fill="#0b1520" stroke="#5aa8f6" stroke-width="1.5"/><path d="M533,316.0l9,5l-9,5z" fill="#5aa8f6"/><text class="tg" x="549" y="326.0">PLAYABLE</text></g>
+<circle cx="46" cy="378.0" r="8" fill="#0b1520" stroke="#5aa8f6" stroke-opacity=".45" stroke-width="2"/>
+<circle class="dot" cx="46" cy="378.0" r="6" style="animation-delay:1.95s"/>
+<circle class="halo" cx="46" cy="378.0" r="8" style="animation-delay:1.95s"/>
+<g class="rw" style="animation-delay:1.95s"><text class="yr" x="72" y="374.0">2024</text><text class="tt" x="186" y="375.0">ENGINEER</text><text class="er" x="186" y="396.0">The degree and the first job</text><text class="er" x="72" y="396.0">06 / 08</text></g>
+<g class="dot" style="animation-delay:1.95s"><rect x="522" y="363.0" width="124" height="28" fill="#0b1520" stroke="#5aa8f6" stroke-width="1.5"/><path d="M533,372.0l9,5l-9,5z" fill="#5aa8f6"/><text class="tg" x="549" y="382.0">PLAYABLE</text></g>
+<circle cx="46" cy="434.0" r="8" fill="#0b1520" stroke="#5aa8f6" stroke-opacity=".45" stroke-width="2"/>
+<circle class="dot" cx="46" cy="434.0" r="6" style="animation-delay:2.25s"/>
+<circle class="halo" cx="46" cy="434.0" r="8" style="animation-delay:2.25s"/>
+<g class="rw" style="animation-delay:2.25s"><text class="yr" x="72" y="430.0">2025</text><text class="tt" x="186" y="431.0">INTEGRATION</text><text class="er" x="186" y="452.0">Consulting</text><text class="er" x="72" y="452.0">07 / 08</text></g>
+<circle cx="46" cy="490.0" r="8" fill="#0b1520" stroke="#5aa8f6" stroke-opacity=".45" stroke-width="2"/>
+<circle class="dot" cx="46" cy="490.0" r="6" style="animation-delay:2.55s"/>
+<circle class="halo" cx="46" cy="490.0" r="8" style="animation-delay:2.55s"/>
+<g class="rw" style="animation-delay:2.55s"><text class="yr" x="72" y="486.0">2026</text><text class="tt" x="186" y="487.0">AI</text><text class="er" x="186" y="508.0">Applied AI</text><text class="er" x="72" y="508.0">08 / 08</text></g>
+<g class="dot" style="animation-delay:2.55s"><rect x="522" y="475.0" width="124" height="28" fill="#0b1520" stroke="#5aa8f6" stroke-width="1.5"/><path d="M533,484.0l9,5l-9,5z" fill="#5aa8f6"/><text class="tg" x="549" y="494.0">PLAYABLE</text></g>
+<g class="nx"><circle cx="46" cy="546.0" r="8" fill="#0b1520" stroke="#5aa8f6" stroke-width="2" stroke-dasharray="4 3"/></g>
+<g class="rw" style="animation-delay:2.85s"><text class="yr" x="72" y="542.0">NEXT</text><text class="tt" x="186" y="543.0" style="fill:#5aa8f6">YOUR TEAM?</text><text class="er" x="186" y="564.0">The only memory I cannot synchronise alone</text><text class="er" x="72" y="564.0">09 / ··</text></g>
+</svg>
