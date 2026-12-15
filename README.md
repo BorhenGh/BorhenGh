@@ -38,6 +38,18 @@ Hi, I’m **Borhen Ghrairi**, a full-stack software engineer from Tunisia (SESAM
   </a>
 </p>
 
+<!-- Bouton animé vers le portfolio (assets/cta-path*.svg) -->
+<p align="center">
+  <a href="https://portoflioborhen.vercel.app">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/BorhenGh/BorhenGh/main/assets/cta-path-m.svg" />
+    <img src="assets/cta-path.svg" alt="See my full path: animated portfolio, 8 steps, playable demos, no sign-up" width="680" />
+  </picture>
+  </a>
+  <br/>
+  <sub>👆 Click to open each step in my portfolio: what I built, the documents and the playable demo.</sub>
+</p>
+
 ## <img src="assets/icons/stack.svg" width="28" align="absmiddle" alt="" /> Tech stack
 
 <p align="center">
@@ -204,6 +216,17 @@ Je m’appelle **Borhen Ghrairi**, ingénieur logiciel full stack en Tunisie (Un
 - 🤖 IA générative en Python : RAG avec sources citées, agents MCP et graphes de connaissances.
 - 🔭 Je conçois **AgriLink** : une marketplace tunisienne de services agricoles, où l’agriculteur trouve près de chez lui une machine, une équipe ou un transport, en arabe, en français ou en anglais, même sans connexion.
 - 🌐 Chaque projet a une **démo en ligne** sur mon [portfolio](https://portoflioborhen.vercel.app) : elle tourne dans le navigateur, avec des données fictives, sans inscription.
+
+<p align="center">
+  <a href="https://portoflioborhen.vercel.app">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/BorhenGh/BorhenGh/main/assets/cta-parcours-m.svg" />
+    <img src="assets/cta-parcours.svg" alt="Voir mon parcours complet : portfolio animé, 8 étapes, démos jouables, sans inscription" width="680" />
+  </picture>
+  </a>
+  <br/>
+  <sub>👆 Cliquez pour ouvrir chaque étape dans mon portfolio : ce que j’ai construit, les documents et la démo jouable.</sub>
+</p>
 
 **Projets avec démo** : apprendre l’anglais en famille (Learn With Daddy), gestion de clinique, gestion d’hôtel, plateforme de freelances (projet d’équipe), gestion de formation (projet d’équipe, 2023), covoiturage (2017), Souk El Hayawan (annonces d’animaux), TounsiKids (boutique de jouets). Sans démo en ligne : association sportive (stage, 2022), Medicus Clinic (stage, 2023), Agazone (projet à deux, 2023), labs DevOps (études, 2023) et une plateforme e-learning (prototype à deux, 2024 – 2025).
 
