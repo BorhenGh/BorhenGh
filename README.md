@@ -174,7 +174,7 @@ Hi, I’m **Borhen Ghrairi**, a full-stack software engineer from Tunisia (SESAM
 
 ### Other projects (no live demo)
 
-- 🏟️ **Sports association website + back-office** (summer 2022) · ASP.NET Core 3.1 Web API, Angular 13, SQL Server · [Code](https://github.com/BorhenGh/GestionAssociationSportiveSTB)
+- 🏟️ **Sports association website + back-office** (summer 2022) · ASP.NET Core 3.1 Web API, Angular 13, SQL Server · private code
 - 🩺 **Medicus Clinic, medical web app** (summer 2023) · patients, appointments and consultations · Spring Boot, Hibernate, PostgreSQL, Angular · company code, not published
 - 🌾 **Agazone** (2023, team of 2) · Laravel 10 / MySQL site connecting farmers with agricultural experts: sign-up with admin validation, expert search by specialty and region, appointments, on-site visits, Q&A · my part: accounts, roles, search, bookings, e-mails · private repo
 - ⚙️ **DevOps labs** (2023, studies) · Jenkins pipelines that build Docker images for a Spring Boot / Angular app and a REST API and start them with Docker Compose, plus Cucumber + Selenium browser tests reported in Jenkins · [Code](https://github.com/BorhenGh/tp4jenkins)
