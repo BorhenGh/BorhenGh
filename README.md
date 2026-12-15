@@ -5,7 +5,7 @@
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BorhenGh/BorhenGh/main/assets/header-dark-m.svg" />
     <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/BorhenGh/BorhenGh/main/assets/header-light-m.svg" />
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BorhenGh/BorhenGh/main/assets/header-dark.svg" />
-    <img src="assets/header-light.svg" alt="Borhen Ghrairi · Full Stack Java / Angular | Python &amp; AI · My path in 8 steps, from 2017 to today" width="100%" />
+    <img src="assets/header-light.svg" alt="Borhen Ghrairi · Full Stack Java / Angular | Python &amp; AI · Tunisia · My path in 8 steps, from 2017 to today" width="680" />
   </picture>
   </a>
 </p>
