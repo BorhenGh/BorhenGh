@@ -191,7 +191,11 @@ Described without client or code. Details in interview.
   - **Front ngenio · assistant and diagnostic**: linked to Forge; a tool-using LLM agent (MCP) over the graph and the manuals · my part: contribution to the assistant (graph-facts tool, LLM cost tracking, manual-based tests, voice-dictated intervention reports) · Python, Pydantic AI, MCP, OpenAI
   - **MRO module · spare-parts stock quality**: business rules designed with the client, read-only CMMS pipeline, the AI proposes and the client validates in Excel; plus a document-check tool written entirely by me (MCP server + Claude Code plugin, verdict with a controlled citation for every rule) · Python, Claude, MCP, PostgreSQL, Playwright
   - for context: a shared **RAG module**, with one profile per use (MRO, Forge, Copilot, application support)
-- 🛟 **AI application support for IBM Maximo** (2026, in development) · the client asks a question ("I have a bug") and gets an automatic answer with its sources and a confidence level; includes a RAG assistant on the Maximo documentation (prototype), opened from a button added to the Maximo interface, built on the shared RAG module · my part: contribution to developing the assistant, and participation in deploying it on Maximo 7.6 (WebSphere), then MAS 8 / MAS 9 (OpenShift) · Python, RAG, AI agent
+- 🛟 **AI application support for IBM Maximo** (2026, in development) · a level-1 support assistant inside Maximo (prototype), built on the shared RAG module · my part: contribution to developing the assistant, and participation in deploying it on Maximo 7.6 (WebSphere), then MAS 8 / MAS 9 (OpenShift) · Python, RAG, OpenSearch, Jira · how it works:
+  1. the user describes the problem in a chat window opened from the Maximo screen; the screen context (session, open application) is picked up automatically
+  2. the assistant answers with its sources, from the Maximo documentation indexed in OpenSearch
+  3. if it is not solved, it opens a Jira ticket assigned to a person, and shows the intervention history
+  4. resolved tickets enrich the knowledge base
 
 
 ## <img src="assets/icons/activity.svg" width="28" align="absmiddle" alt="" /> GitHub activity
@@ -230,7 +234,7 @@ Je m’appelle **Borhen Ghrairi**, ingénieur logiciel full stack en Tunisie (Un
 
 **Projets avec démo** : apprendre l’anglais en famille (Learn With Daddy), gestion de clinique, gestion d’hôtel, plateforme de freelances (projet d’équipe), gestion de formation (projet d’équipe, 2023), covoiturage (2017), Souk El Hayawan (annonces d’animaux), TounsiKids (boutique de jouets). Sans démo en ligne : association sportive (stage, 2022), Medicus Clinic (stage, 2023), Agazone (projet à deux, 2023), labs DevOps (études, 2023) et une plateforme e-learning (prototype à deux, 2024 – 2025).
 
-**Projets professionnels (2025 – 2026, confidentiels, décrits sans client ni code)** : planificateur d'interventions de maintenance intégré à la GMAO, connecteur Azure DevOps → Jira, **Copilot Ngenio**, plateforme d'IA pour la maintenance industrielle (Forge : qualité des données GMAO ; front ngenio : assistant et diagnostic ; module MRO : qualité du stock de pièces de rechange), et support applicatif Maximo par IA (en développement).
+**Projets professionnels (2025 – 2026, confidentiels, décrits sans client ni code)** : planificateur d'interventions de maintenance intégré à la GMAO, connecteur Azure DevOps → Jira, **Copilot Ngenio**, plateforme d'IA pour la maintenance industrielle (Forge : qualité des données GMAO ; front ngenio : assistant et diagnostic ; module MRO : qualité du stock de pièces de rechange), et support applicatif Maximo par IA : un assistant de support de niveau 1 dans Maximo (en développement).
 
 - 📫 Contact : [LinkedIn](https://www.linkedin.com/in/borhen-ghrairi-48040b141/) · [e-mail](mailto:borhenghrairi7@gmail.com) · [portfolio](https://portoflioborhen.vercel.app)
 
