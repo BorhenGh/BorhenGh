@@ -170,14 +170,16 @@ Hi, I’m **Borhen Ghrairi**, a full-stack software engineer from Tunisia (SESAM
 
 ### Professional work (2025 – 2026, confidential)
 
-Described without client, product name or code. Details in interview.
+Described without client or code. Details in interview.
 
 - 🗓️ **Maintenance work-order scheduler** (2025) · calendar, drag-and-drop technician assignment, team workload; launched from the client's CMMS (IBM Maximo 7.6 / MAS 8), which provides work orders and receives assignments · Spring Boot, Angular, REST
 - 🔗 **Ticket connector Azure DevOps → Jira** (2025) · webhooks in, Jira REST API out, real time, no duplicates; fields, comments, attachments, links and status · Java 17, Spring Boot 3, Docker on AWS
-- 🕸️ **CMMS data → knowledge graph pipeline** (2026) · capture, data-quality audit, LLM enrichment of free text after pseudonymisation, publishing to Neo4j; one configuration folder per client · my part: most of the Spring Boot orchestrator and the Angular screens · Java 21, Spring Boot 3, Angular, FastAPI, Neo4j
-- 🛠️ **AI diagnostic assistant for maintenance technicians** (2026) · tool-using LLM agent (MCP) over the knowledge graph and the manuals · my part: graph-facts tool, LLM cost tracking, manual-based tests, voice-dictated intervention reports · Python, Pydantic AI, MCP, OpenAI
-- 📦 **AI-assisted spare-parts stock audit** (2026) · business rules designed with the client (criticality, shortage risk, value, turnover), read-only CMMS pipeline, the AI proposes and the client validates in Excel, automated tests · Python, Claude, PostgreSQL, Playwright
-- 📄 **Business-rule check in client documents** (2026) · MCP server + Claude Code plugin: verdict with a controlled citation for every rule, missing rules proposed, Excel traceability report · written entirely by me · Python, MCP
+- 🤖 **Copilot Ngenio, AI platform for industrial maintenance** (2026, in development, multi-client, on top of the client's CMMS: IBM Maximo, CARL, etc.) · one project, several modules:
+  - **Forge · CMMS data quality**: CMMS data loaded into a Neo4j knowledge graph to improve its quality (capture, data-quality audit, LLM enrichment of free text after pseudonymisation) · my part: most of the Spring Boot orchestrator and the Angular screens · Java 21, Spring Boot 3, Angular, FastAPI, Neo4j
+  - **Front ngenio · assistant and diagnostic**: linked to Forge; a tool-using LLM agent (MCP) over the graph and the manuals · my part: contribution to the assistant (graph-facts tool, LLM cost tracking, manual-based tests, voice-dictated intervention reports) · Python, Pydantic AI, MCP, OpenAI
+  - **MRO module · spare-parts stock quality**: business rules designed with the client, read-only CMMS pipeline, the AI proposes and the client validates in Excel; plus a document-check tool written entirely by me (MCP server + Claude Code plugin, verdict with a controlled citation for every rule) · Python, Claude, MCP, PostgreSQL, Playwright
+  - for context: a shared **RAG module**, with one profile per use (MRO, Forge, Copilot, application support)
+- 🛟 **AI application support for IBM Maximo** (2026, in development) · the client asks a question ("I have a bug") and gets an automatic answer with its sources and a confidence level; includes a RAG assistant on the Maximo documentation (prototype), opened from a button added to the Maximo interface, built on the shared RAG module · my part: contribution to development, and participation in deploying the assistant on Maximo 7.6 (WebSphere), then MAS 8 / MAS 9 (OpenShift) · Python, RAG, AI agent
 
 
 ## <img src="assets/icons/activity.svg" width="28" align="absmiddle" alt="" /> GitHub activity
@@ -205,7 +207,7 @@ Je m’appelle **Borhen Ghrairi**, ingénieur logiciel full stack en Tunisie (Un
 
 **Projets avec démo** : apprendre l’anglais en famille (Learn With Daddy), gestion de clinique, gestion d’hôtel, plateforme de freelances (projet d’équipe), gestion de formation (projet d’équipe, 2023), covoiturage (2017), Souk El Hayawan (annonces d’animaux), TounsiKids (boutique de jouets). Sans démo en ligne : association sportive (stage, 2022), Medicus Clinic (stage, 2023), Agazone (projet à deux, 2023), labs DevOps (études, 2023) et une plateforme e-learning (prototype à deux, 2024 – 2025).
 
-**Projets professionnels (2025 – 2026, confidentiels, décrits sans client ni code)** : planificateur d'interventions de maintenance intégré à la GMAO, connecteur Azure DevOps → Jira, chaîne de données GMAO → graphe de connaissances, assistant IA de diagnostic, audit IA de stock de pièces de rechange, vérification de règles métier dans les documents d'un client.
+**Projets professionnels (2025 – 2026, confidentiels, décrits sans client ni code)** : planificateur d'interventions de maintenance intégré à la GMAO, connecteur Azure DevOps → Jira, **Copilot Ngenio**, plateforme d'IA pour la maintenance industrielle (Forge : qualité des données GMAO ; front ngenio : assistant et diagnostic ; module MRO : qualité du stock de pièces de rechange), et support applicatif Maximo par IA (en développement).
 
 - 📫 Contact : [LinkedIn](https://www.linkedin.com/in/borhen-ghrairi-48040b141/) · [e-mail](mailto:borhenghrairi7@gmail.com) · [portfolio](https://portoflioborhen.vercel.app)
 
